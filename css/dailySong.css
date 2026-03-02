@@ -1,0 +1,67 @@
+#daily {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    gap: 24px; /* Gap between elements */
+    padding: 1em;
+    border-radius: 0.5em;
+    overflow: hidden; /* Needed for border-radius */
+}
+
+.daily-bg {
+    position: absolute;
+    inset: 0; /* covers the entire parent */
+    z-index: 0; /* keeps it in the back */
+
+    filter: brightness(0.35);
+    background-size: cover;
+    background-position: center;
+}
+
+.daily-cover {
+    position: relative;
+    z-index: 1;
+
+    height: 20em; /* Affects daily div height too */
+    
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.daily-info { /* song and release container */
+    position: relative;
+    z-index: 1;
+    flex: 1;
+
+    color: white;
+
+    * {
+        background-color:hwb(0 20% 80% / 0.7);
+        border: 1px solid #ffffff80;
+        border-radius: 0.5em;
+        text-align: center;
+    }
+}
+
+.daily-title { /* song name */
+    font-size: 2em;
+}
+
+.daily-album { /* release name */
+    font-size: 1.5em;
+    opacity: 0.8;
+}
+
+.daily-embeds {
+    text-decoration: underline;
+    color:white;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+}

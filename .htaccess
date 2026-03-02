@@ -1,0 +1,13 @@
+RewriteEngine On
+
+# Redirect root to home
+RewriteRule ^$ /pages/home.php [L,R=302]
+
+# Serve css, js, assets directly without rewriting
+RewriteCond %{REQUEST_URI} !^/css/
+RewriteCond %{REQUEST_URI} !^/js/
+RewriteCond %{REQUEST_URI} !^/assets/
+RewriteCond %{REQUEST_URI} !^/pages/
+
+# Rewrite clean URLs to /pages/
+RewriteRule ^(.+)$ /pages/$1 [L]

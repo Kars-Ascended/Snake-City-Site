@@ -1,0 +1,18 @@
+:root {
+    --main: #202726;
+    --white: #cacabc;
+    --accent: #3cac8d;
+    --accent2: #a54f4d;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    
+    background: var(--accent);
+    /*background-image: url('/assets/SpotifyBannerVertical.png');
+    background-size: cover;*/
+}

@@ -1,0 +1,40 @@
+a {
+    color: inherit; /* site default */
+    text-decoration: none; 
+}
+
+[button] {
+    margin: 0.5em;
+    padding: 0.5em;
+
+    cursor: pointer;
+    border: 2px solid #ffffff80;
+    border-radius: 0.3em;
+    background-color: var(--accent);
+}
+
+main-element {
+    display: block; /* default is inline, wont show */
+    margin-inline: 10%;
+    margin-block:1em;
+    padding: 01px; /* fixes gap between nav */
+
+    border: #ffffff80 1px solid;
+    border-radius: 0.5em;
+    /*background-color: hsla(160, 100%, 75%, 0.5); cant make it look good yet */
+    background-color: var(--white);
+}
+
+main-element:nth-of-type(1)
+{
+    margin-inline: 5% !important;
+
+} 
+
+[underline] {
+    text-decoration: underline;
+}
+
+[center] {
+    text-align: center;
+}
