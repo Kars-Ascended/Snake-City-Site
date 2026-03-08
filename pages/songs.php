@@ -1,6 +1,6 @@
 <?php include("../backend/includes/base.php"); ?>
 
-<main-element>
+<main-element welcome>
     <h1 center>-- Songs --</h1>
 </main-element>
 

@@ -1,6 +1,6 @@
 <?php include("../backend/includes/base.php"); ?>
 
-<main-element>
+<main-element welcome>
     <h1 center>-- About --</h1>
 </main-element>
 

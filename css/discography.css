@@ -1,0 +1,40 @@
+.discography {
+    display:flex;
+    overflow: hidden;
+    overflow-x:scroll;
+}
+
+.release {
+    position: relative;
+    width: 30em;
+    height: 30em;
+    flex-shrink: 0; /* fixes width */
+
+    margin:1em;
+    padding: 1em;
+
+    * {
+        /* keeps everything above background */
+        position: relative;
+        z-index: 1; 
+    }
+
+    p {
+        color: white;
+        background-color:hwb(0 20% 80% / 0.7);
+        border: 1px solid #ffffff80;
+        border-radius: 0.5em;
+        text-align: center;
+    }
+
+    .bg {
+        border-radius: 1em;
+        position: absolute;
+        inset: 0;
+        background-size: cover;
+        background-position: center;
+        filter: brightness(0.5);
+        z-index: 0;
+        width: 100%;
+    }
+}

@@ -1,19 +1,18 @@
 .lyrics-parent {
-  display: flex;
-  flex-wrap: wrap;
-  list-style: none;
-  padding-left: 0;
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+
+	margin: 1em;
+	gap: 1em;
 }
 
 .lyrics-child {
-    padding: 01px; /* fixes gap between nav */
-
+    flex-basis: calc(25% - 1em); /* Account for gap */
+	
+	padding-inline: 0.5em;
     border: #ffffff80 1px solid;
     border-radius: 0.5em;
-    /*background-color: hsla(160, 100%, 75%, 0.5); cant make it look good yet */
     background-color: var(--white);
-
-
-  flex-basis: 25%;
-  outline: 1px solid;
+    outline: 1px solid;
 }

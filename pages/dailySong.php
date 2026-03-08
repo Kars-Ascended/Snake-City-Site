@@ -1,5 +1,9 @@
 <?php include("../backend/includes/base.php"); ?>
 
+<main-element welcome>
+    <h1 center>-- Daily Song --</h1>
+</main-element>
+
 <?php
     // Load database and fetch daily song
     $dbPath = __DIR__ . '/../backend/db/SnakeCitySite.db';
@@ -25,10 +29,6 @@
         $youtubeId = $track['song_id_youtube'];
     }
 ?>
-
-<main-element>
-    <h1 center>-- Daily Song --</h1>
-</main-element>
 
 <main-element>
     <?php if ($track): ?>
